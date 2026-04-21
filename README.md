@@ -4,8 +4,8 @@
 
 |     Name      |       SRN     |
 |---------------|---------------|
-| Apeksha Ashok | PES1UG24AM048 |
-| Avanthika J   | PES1UG24AM059 |
+| Aryan Singh | PES1UG24086 |
+| Aryan Musale   | PES1UG24CS085 |
 
 *(Replace with your actual names and SRNs)*
 
